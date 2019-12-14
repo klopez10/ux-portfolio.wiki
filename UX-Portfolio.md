@@ -1,1 +1,0 @@
-Ongoing repository for my UX portfolio.
